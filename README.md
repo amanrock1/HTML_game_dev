@@ -2,6 +2,8 @@
 
 > A high-performance, retro-styled 2D cyberpunk action platformer built with **pure HTML5 Canvas and Vanilla JavaScript**.
 
+🌐 **Live Demo**: [https://amanrock1.github.io/HTML_game_dev/](https://amanrock1.github.io/HTML_game_dev/)
+
 ![Cyber Runner 2D](https://img.shields.io/badge/Language-Vanilla%20JS-yellow.svg)
 ![HTML5 Canvas](https://img.shields.io/badge/Rendering-HTML5%20Canvas-orange.svg)
 ![Web Audio API](https://img.shields.io/badge/Audio-Web%20Audio%20API-blue.svg)
@@ -13,6 +15,24 @@
 * **Student Name**: Aman Kumar Prabhat
 * **Registration Number**: 24BCG10092
 * **Project Type**: Web-Based 2D Game Development
+
+---
+
+## 🌐 How to Enable Free Live Web Deployment (GitHub Pages)
+
+Your live deployment link will be: **`https://amanrock1.github.io/HTML_game_dev/`**
+
+Follow these 4 simple steps to activate it on GitHub (takes 30 seconds):
+
+1. Open your repository: [https://github.com/amanrock1/HTML_game_dev](https://github.com/amanrock1/HTML_game_dev)
+2. Click **⚙️ Settings** (top tab bar).
+3. On the left sidebar, click **Pages** (under *Code and automation*).
+4. Under **Build and deployment**:
+   * **Source**: Choose `Deploy from a branch`
+   * **Branch**: Select `main` and `/ (root)`
+   * Click **Save**!
+
+> ⏳ In about 1 minute, GitHub will build your site and make your game live at: **https://amanrock1.github.io/HTML_game_dev/**
 
 ---
 
@@ -88,13 +108,8 @@ HTML_game_dev/
    ```
 
 2. **Launch the Game**:
-   * Simply double-click `index.html` to open it in any modern web browser (Chrome, Edge, Firefox, Safari).
-   * Or run a local HTTP server:
-     ```bash
-     npx serve .
-     # or
-     python -m http.server 8000
-     ```
+   * Double-click `index.html` in any browser.
+   * Or run: `python -m http.server 8000`
 
 ---
 
